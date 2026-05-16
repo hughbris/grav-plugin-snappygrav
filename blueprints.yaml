@@ -1,6 +1,6 @@
 name: SnappyGrav
-version: 1.9.1
-description: Save a page, branch or all website in PDF format
+version: 2.0.0
+description: PDF conversion utilities for Grav websites and forms
 icon: file-pdf-o
 author:
   name: Severo Iuliano

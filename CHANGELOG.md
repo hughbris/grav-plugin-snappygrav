@@ -1,3 +1,13 @@
+# v2.0.0
+## 17-05-2026
+
+1. [](#new)
+    * `cache_dir` config option for mPDF, which may help processing speed and permission issues (0b9f6fa)
+    * `front_end` config toggle so front end code is only loaded when needed (92518dc)
+1. [](#improved)
+    * dependency versions incremented for composer (4c0c1f6)
+    * sensible changelog date format option taken (41ac30f)
+
 # v2.0-beta
 ## 19-12-2023
 
