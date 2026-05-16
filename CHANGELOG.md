@@ -1,20 +1,20 @@
 # v2.0-beta
-## 19/12/2023
+## 19-12-2023
 
 1. [](#improved)
-    * Remove vendor directory and require `composer require`
+    * Remove vendor directory and require `composer require` or `composer install` (7abc9ca)
 1. [] (#bugfix)
     * Docs prescribe pinning "psr/http-message" and "psr/log" versions for Grav core compat
 
 # v1.9.1
-## 01/23/2019
+## 23-01-2019
 
 1. [](#bugfix)
     * Translated hardcoded strings. Thanks @hughbris [#43](https://github.com/iusvar/grav-plugin-snappygrav/issues/43)
     * Added control over the existence of wkhtmltopdf in the O.S. Thanks @hughbris [#44](https://github.com/iusvar/grav-plugin-snappygrav/issues/44)
 
 # v1.9.0
-## 01/10/2019
+## 10-01-2019
 
 1. [](#new)
     * local language for the export button. Thanks @algofribaz [#41](https://github.com/iusvar/grav-plugin-snappygrav/issues/41)
@@ -30,7 +30,7 @@
 
 
 # v1.9.0-beta.1
-## 11/15/2018
+## 15-11-2018
 
 1. [](#new)
     * Added a text area to insert additional CSS.
@@ -41,7 +41,7 @@
     * The KnpLabs Snappy and Wkhtmltopdf libraries have been removed. Both these and mPDF and TCPDF must be installed by the administrator.
 
 # v1.8.0
-## 09/27/2018
+## 27-09-2018
 
 1. [](#new)
     * [#37](https://github.com/iusvar/grav-plugin-snappygrav/issues/37) Add branch export for more subfolderlevels
@@ -51,7 +51,7 @@
     * Added settings for page_break.
 
 # v1.7.0
-## 09/04/2018
+## 04-09-2018
 
 1. [](#new)
     * Added h4cc/wkhtmltopdf-amd64 library after suggestion - Make amd64 default [#33](https://github.com/iusvar/grav-plugin-snappygrav/issues/33)
@@ -60,7 +60,7 @@
     * Restored Markdown Info [#34](https://github.com/iusvar/grav-plugin-snappygrav/issues/34)
 
 # v1.6.2
-## 09/04/2018
+## 04-09-2018
 
 1. [](#new)
     * Added settings for set_time_limit. 60 sec timeout [#25](https://github.com/iusvar/grav-plugin-snappygrav/issues/25)
@@ -68,31 +68,31 @@
     * Search text not aligned with learn2 theme if snappygrav plugin is enabled [#32](https://github.com/iusvar/grav-plugin-snappygrav/issues/32)
 
 # v1.6.1
-## 06/13/2018
+## 13-06-2018
 
 1. [](#bugfix)
     * Pages are not ordered [#30](https://github.com/iusvar/grav-plugin-snappygrav/issues/30)
 
 # v1.6.0
-## 12/21/2017
+## 21-12-2017
 
 1. [](#new)
     * Added settings for Print Media Type [#26](https://github.com/iusvar/grav-plugin-snappygrav/issues/26)
 
 # v1.5.5
-## 09/04/2017
+## 04-09-2017
 
 1. [](#bugfix)
     * Relative path of wkhtmltopdf folder incorrect [#23](https://github.com/iusvar/grav-plugin-snappygrav/issues/23)
 
 # v1.5.4
-## 09/04/2017
+## 04-09-2017
 
 1. [](#bugfix)
     * Branch Selection [#22](https://github.com/iusvar/grav-plugin-snappygrav/issues/22)
 
 # v1.5.3
-## 09/04/2017
+## 04-09-2017
 
 1. [](#improved)
     * New site with working [demo](http://iusvar.alwaysdata.net/grav/)
@@ -100,19 +100,19 @@
     * Fixed undefined variable: where [#21](https://github.com/iusvar/grav-plugin-snappygrav/issues/21)
 
 # v1.5.2
-## 07/23/2017
+## 23-07-2017
 
 1. [](#bugfix)
     * Correct dates in wrong format in CHANGELOG.md
 
 # v1.5.1
-## 07/21/2017
+## 21-07-2017
 
 1. [](#bugfix)
     * Deleted unnecessary control [#20](https://github.com/iusvar/grav-plugin-snappygrav/issues/20)
 
 # v1.5.0
-## 07/20/2017
+## 20-07-2017
 
 1. [](#new)
     * Added functionality for knowledge-base theme. See also [#10](https://github.com/iusvar/grav-plugin-snappygrav/issues/10)
@@ -130,7 +130,7 @@
     * Fixed settings for wkhtmltopdf installed on the server [#19](https://github.com/iusvar/grav-plugin-snappygrav/issues/19)
 
 # v1.4.2
-## 05/23/2017
+## 23-05-2017
 
 1. [](#bugfix)
     * Replaced break with exit
@@ -138,13 +138,13 @@
     * Uploading dependencies automatically delayed
 
 # v1.4.1
-## 05/05/2017
+## 05-05-2017
 
 1. [](#bugfix)
     * Updated blueprints and languages
 
 # v1.4.0
-## 05/05/2017
+## 05-05-2017
 
 1. [](#improved)
     * Added breadcrumbs [#16](https://github.com/iusvar/grav-plugin-snappygrav/issues/16)
@@ -154,7 +154,7 @@
 
 
 # v1.3.1-rc.1
-## 04/02/2017
+## 02-04-2017
 
 1. [](#improved)
     * Updated `README.md`
@@ -163,14 +163,14 @@
     * Added `.gitattributes`
 
 # v1.3.0
-## 03/30/2017
+## 30-03-2017
 
 1. [](#new)
     * Added Česky translations [#11](https://github.com/iusvar/grav-plugin-snappygrav/pull/11) (Thanks to [@rbukovansky](https://github.com/rbukovansky) for the PR)
     * Added toggle buttons for preface option [#12](https://github.com/iusvar/grav-plugin-snappygrav/issues/12)
     
 # v1.2.0
-## 03/28/2017
+## 28-03-2017
 
 1. [](#new)
     * Simplified connection with the creation of a function TWIG
@@ -180,7 +180,7 @@
     * Bugfix plugin [#6](https://github.com/iusvar/grav-plugin-snappygrav/issues/6), [#7](https://github.com/iusvar/grav-plugin-snappygrav/issues/7) and [#10](https://github.com/iusvar/grav-plugin-snappygrav/issues/10)
 
 # v1.1.1
-## 10/30/2015
+## 30-10-2015
 
 1. [](#bugfix)
     * Bugfix in blueprints.yaml [#5](https://github.com/iusvar/grav-plugin-snappygrav/pull/5)
@@ -188,7 +188,7 @@
     * Added built_in_css in Settings Defaults
 
 # v1.1.0
-## 10/28/2015
+## 28-10-2015
 
 1. [](#new)
     * Add the ability to a have custom template, with CSS [#3](https://github.com/iusvar/grav-plugin-snappygrav/pull/3) & [#4](https://github.com/iusvar/grav-plugin-snappygrav/pull/4)
@@ -201,19 +201,19 @@
     * Fixed the default zoom in `blueprints.yaml`
 
 # v1.0.3
-## 10/03/2015
+## 03-10-2015
 
 1. [](#bugfix) 
     * Bugfix in blueprints.yaml
 
 # v1.0.2
-## 10/02/2015
+## 02-10-2015
 
 1. [](#bugfix) 
     * Bugfix in CHANGELOG.md
 
 # v1.0.1
-## 10/01/2015
+## 01-10-2015
 
 1. [](#improved)
     * Improved blueprints for Grav Admin plugin
@@ -223,7 +223,7 @@
     * Bugfix in snappygrav.yaml
 
 # v1.0.0
-## 09/04/2015
+## 04-09-2015
 
 1. [](#new)
     * Initial release.
